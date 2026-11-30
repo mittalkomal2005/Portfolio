@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komal Mittal | FinTech & AI Portfolio</title>
+  <meta name="description" content="Professional portfolio of Komal Mittal – MBA FinTech & Artificial Intelligence specialist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#f0f7ff', 100: '#e0effe', 200: '#bae0fd', 300: '#7cc8fb',
+              400: '#36aaf5', 500: '#0c8ee6', 600: '#0070c4', 700: '#0159a0',
+              800: '#064b84', 900: '#0b3f6e', 950: '#072849',
+            },
+            accent: { 400: '#f0b429', 500: '#d69e2e', 600: '#b7791f' }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          boxShadow: {
+            'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.08)',
+            'glow': '0 0 40px -10px rgba(12, 142, 230, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #0b1220; }
+    .gradient-text {
+      background: linear-gradient(135deg, #36aaf5 0%, #7cc8fb 45%, #f0b429 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .glass {
+      background: rgba(26, 35, 50, 0.72); backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .card-hover { transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px -12px rgba(12, 142, 230, 0.25);
+      border-color: rgba(54, 170, 245, 0.3);
+    }
+    .nav-link { position: relative; }
+    .nav-link::after {
+      content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px;
+      background: linear-gradient(90deg, #0c8ee6, #f0b429); transition: width 0.3s ease;
+    }
+    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+    .skill-tag { transition: all 0.25s ease; }
+    .skill-tag:hover { background: rgba(12, 142, 230, 0.2); border-color: #36aaf5; transform: scale(1.05); }
+    .section-divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(54, 170, 245, 0.4), transparent); }
+    .photo-frame { position: relative; }
+    .photo-frame::before {
+      content: ''; position: absolute; inset: -8px; border-radius: 1.25rem;
+      background: linear-gradient(135deg, #0c8ee6, #36aaf5, #f0b429); z-index: -1; opacity: 0.55; filter: blur(14px);
+    }
+    .photo-frame::after {
+      content: ''; position: absolute; inset: -3px; border-radius: 1.1rem;
+      background: linear-gradient(135deg, #36aaf5, #7cc8fb, #f0b429); z-index: -1;
+    }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-in { animation: fadeInUp 0.7s ease-out forwards; }
+    .delay-100 { animation-delay: 0.1s; } .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; } .delay-400 { animation-delay: 0.4s; }
+  </style>
+</head>
+<body class="font-sans text-slate-200 antialiased">
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <a href="#home" class="flex items-center gap-2 group">
+          <span class="text-xl sm:text-2xl font-display font-bold tracking-tight text-white group-hover:text-primary-300 transition-colors">KM</span>
+          <span class="hidden sm:inline text-sm font-medium text-slate-400 group-hover:text-slate-200 transition-colors">Komal Mittal</span>
+        </a>
+        <div class="hidden md:flex items-center gap-7">
+          <a href="#about" class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">About</a>
+          <a href="#education" class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Education</a>
+          <a href="#skills" class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Skills</a>
+          <a href="#projects" class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Projects</a>
+          <a href="#leadership" class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Leadership</a>
+          <a href="#certifications" class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Certifications</a>
+          <a href="#contact" class="nav-link text-sm font-medium text-slate-300 hover:text-white transition-colors">Contact</a>
+          <a href="Komal_Mittal_CV.pdf" download class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-primary-600/20 border border-primary-500/30 text-primary-300 text-xs font-medium hover:bg-primary-600/30 hover:border-primary-400/50 transition-all">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            CV
+          </a>
+        </div>
+        <button id="menuBtn" class="md:hidden p-2 rounded-lg text-slate-300 hover:bg-slate-800/60 transition" aria-label="Toggle menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden glass border-t border-white/5">
+      <div class="px-5 py-4 flex flex-col gap-1">
+        <a href="#about" class="mobile-link py-2.5 text-slate-300 hover:text-white">About</a>
+        <a href="#education" class="mobile-link py-2.5 text-slate-300 hover:text-white">Education</a>
+        <a href="#skills" class="mobile-link py-2.5 text-slate-300 hover:text-white">Skills</a>
+        <a href="#projects" class="mobile-link py-2.5 text-slate-300 hover:text-white">Projects</a>
+        <a href="#leadership" class="mobile-link py-2.5 text-slate-300 hover:text-white">Leadership</a>
+        <a href="#certifications" class="mobile-link py-2.5 text-slate-300 hover:text-white">Certifications</a>
+        <a href="#contact" class="mobile-link py-2.5 text-slate-300 hover:text-white">Contact</a>
+        <a href="Komal_Mittal_CV.pdf" download class="mobile-link py-2.5 text-primary-300 font-medium flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          Download CV
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-1/4 -left-32 w-96 h-96 bg-primary-600/20 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-1/4 -right-32 w-96 h-96 bg-accent-500/10 rounded-full blur-3xl"></div>
+    </div>
+    <div class="relative max-w-6xl mx-auto px-5 sm:px-8 w-full">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-7 order-2 lg:order-1">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary-500/10 border border-primary-500/20 text-primary-300 text-xs font-medium mb-6 animate-in">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary-400 animate-pulse"></span>
+            MBA · FinTech & Artificial Intelligence
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white leading-tight tracking-tight mb-5 animate-in delay-100">
+            Komal <span class="gradient-text">Mittal</span>
+          </h1>
+          <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-xl mb-8 animate-in delay-200">
+            Bridging finance and technology to drive intelligent automation, sharper decision-making and next-generation financial services.
+          </p>
+          <div class="flex flex-wrap gap-3.5 animate-in delay-300">
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary-600 hover:bg-primary-500 text-white font-semibold text-sm shadow-glow transition-all">
+              Get in Touch
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="Komal_Mittal_CV.pdf" download class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary-600/15 border border-primary-500/30 hover:bg-primary-600/25 hover:border-primary-400/50 text-primary-200 font-medium text-sm transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              Download CV
+            </a>
+            <a href="https://linkedin.com/in/komal-mittal-1a0b3a2aa" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl glass hover:bg-white/10 text-slate-200 font-medium text-sm transition-all">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+          <div class="mt-12 grid grid-cols-3 gap-6 max-w-md animate-in delay-400">
+            <div><div class="text-2xl font-bold text-white">MBA</div><div class="text-xs text-slate-400 mt-0.5">FinTech & AI</div></div>
+            <div><div class="text-2xl font-bold text-white">4+</div><div class="text-xs text-slate-400 mt-0.5">Leadership Roles</div></div>
+            <div><div class="text-2xl font-bold text-white">3</div><div class="text-xs text-slate-400 mt-0.5">Certifications</div></div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center lg:justify-end">
+          <div class="photo-frame relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 animate-in delay-200">
+            <img src="profile.jpg" alt="Komal Mittal – Professional Portrait" class="w-full h-full object-cover object-top rounded-2xl shadow-2xl"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl mx-auto"></div>
+
+  <!-- About -->
+  <section id="about" class="py-20 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
+        <div class="lg:w-1/3">
+          <h2 class="text-sm font-semibold tracking-widest text-primary-400 uppercase mb-3">Professional Summary</h2>
+          <h3 class="text-3xl sm:text-4xl font-display font-bold text-white leading-tight">Building the intersection of finance & intelligent systems</h3>
+        </div>
+        <div class="lg:w-2/3 space-y-5 text-slate-300 leading-relaxed text-[15px] sm:text-base">
+          <p>MBA student specialising in <strong class="text-white">FinTech and Artificial Intelligence</strong>, with a strong Bachelor of Commerce foundation and demonstrated leadership across student organisations. Passionate about applying technology to financial operations, accounting automation and data-driven business decision-making.</p>
+          <p>Completed executive learning in <strong class="text-white">AI-powered product management and growth marketing</strong> through IIM Rohtak, alongside foundational FinTech and AI productivity programmes through LinkedIn Learning and EY. Combines campus leadership, entrepreneurship exposure and a practical, project-oriented mindset.</p>
+          <div class="pt-4 flex flex-wrap gap-3">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-500/10 border border-primary-500/20 text-primary-300 text-xs font-medium">FinTech</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-500/10 border border-primary-500/20 text-primary-300 text-xs font-medium">Accounting Automation</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-500/10 border border-primary-500/20 text-primary-300 text-xs font-medium">AI in Business</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-500/10 border border-primary-500/20 text-primary-300 text-xs font-medium">Product Management</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-500/10 border border-primary-500/20 text-primary-300 text-xs font-medium">Growth Strategy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl mx-auto"></div>
+
+  <!-- Education -->
+  <section id="education" class="py-20 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-sm font-semibold tracking-widest text-primary-400 uppercase mb-3">Education</h2>
+        <h3 class="text-3xl sm:text-4xl font-display font-bold text-white">Academic Journey</h3>
+      </div>
+      <div class="space-y-6">
+        <div class="glass rounded-2xl p-6 sm:p-8 card-hover">
+          <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+            <div class="flex-1">
+              <div class="flex items-center gap-3 mb-2">
+                <div class="w-10 h-10 rounded-xl bg-primary-500/20 flex items-center justify-center text-primary-300">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold text-white">MBA – FinTech & Artificial Intelligence</h4>
+                  <p class="text-sm text-primary-300">Lovely Professional University · Mittal School of Business</p>
+                </div>
+              </div>
+              <p class="text-slate-400 text-sm mt-3 ml-[52px]">Currently pursuing. Specialising in the application of financial technology and artificial intelligence to business and finance.</p>
+            </div>
+            <div class="sm:text-right"><span class="inline-block px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-medium border border-emerald-500/20">In Progress</span></div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 sm:p-8 card-hover">
+          <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+            <div class="flex-1">
+              <div class="flex items-center gap-3 mb-2">
+                <div class="w-10 h-10 rounded-xl bg-accent-500/15 flex items-center justify-center text-accent-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold text-white">Bachelor of Commerce</h4>
+                  <p class="text-sm text-primary-300">Apeejay College of Fine Arts, Jalandhar, India</p>
+                </div>
+              </div>
+              <p class="text-slate-400 text-sm mt-3 ml-[52px]">Strong foundation in commerce and accounting. Active student leadership across MAC Forum, Entrepreneurship Development Cell and Student Central Association.</p>
+            </div>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div class="glass rounded-2xl p-6 card-hover">
+            <h4 class="text-base font-semibold text-white mb-1">Class XII</h4>
+            <p class="text-sm text-slate-400 mb-3">Cambridge Innovative School, Jalandhar</p>
+            <div class="text-2xl font-bold text-primary-300">75.8%</div>
+          </div>
+          <div class="glass rounded-2xl p-6 card-hover">
+            <h4 class="text-base font-semibold text-white mb-1">Class X</h4>
+            <p class="text-sm text-slate-400 mb-3">Cambridge Innovative School, Jalandhar</p>
+            <div class="text-2xl font-bold text-primary-300">84.7%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl mx-auto"></div>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-sm font-semibold tracking-widest text-primary-400 uppercase mb-3">Expertise</h2>
+        <h3 class="text-3xl sm:text-4xl font-display font-bold text-white">Core Competencies</h3>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="glass rounded-2xl p-6 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-primary-500/20 flex items-center justify-center text-primary-300 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h4 class="text-base font-semibold text-white mb-3">FinTech & AI</h4>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">FinTech Fundamentals</span>
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">AI-enabled Productivity</span>
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">Accounting Automation</span>
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">ERP & Business Workflows</span>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-accent-500/15 flex items-center justify-center text-accent-400 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h4 class="text-base font-semibold text-white mb-3">Product & Growth</h4>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">Product Management</span>
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">Growth Marketing</span>
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">Entrepreneurship</span>
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">Business Communication</span>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover sm:col-span-2 lg:col-span-1">
+          <div class="w-11 h-11 rounded-xl bg-emerald-500/15 flex items-center justify-center text-emerald-400 mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h4 class="text-base font-semibold text-white mb-3">Tools & Leadership</h4>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">Microsoft Excel & Office</span>
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">Event Planning</span>
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">Team Coordination</span>
+            <span class="skill-tag px-2.5 py-1 rounded-md bg-slate-800/80 border border-white/5 text-xs text-slate-300">Collaboration</span>
+          </div>
+        </div>
+      </div>
+      <div class="mt-10 glass rounded-2xl p-6 sm:p-8">
+        <h4 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-5">Technical & Professional Skills</h4>
+        <div class="flex flex-wrap gap-2.5">
+          <span class="px-3.5 py-1.5 rounded-full bg-primary-500/15 border border-primary-500/25 text-sm text-primary-200">Microsoft Excel</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-primary-500/15 border border-primary-500/25 text-sm text-primary-200">Microsoft Office</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-primary-500/15 border border-primary-500/25 text-sm text-primary-200">AI Productivity Tools</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-primary-500/15 border border-primary-500/25 text-sm text-primary-200">Computer Proficiency</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-slate-700/50 border border-white/10 text-sm text-slate-300">Verbal & Written Communication</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-slate-700/50 border border-white/10 text-sm text-slate-300">Multilingual Communication</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-slate-700/50 border border-white/10 text-sm text-slate-300">Teamwork</span>
+          <span class="px-3.5 py-1.5 rounded-full bg-slate-700/50 border border-white/10 text-sm text-slate-300">Telephone Etiquette</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl mx-auto"></div>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-sm font-semibold tracking-widest text-primary-400 uppercase mb-3">Featured Work</h2>
+        <h3 class="text-3xl sm:text-4xl font-display font-bold text-white">Projects</h3>
+      </div>
+      <div class="glass rounded-2xl overflow-hidden card-hover">
+        <div class="p-6 sm:p-8 lg:p-10">
+          <div class="flex flex-col lg:flex-row lg:items-start gap-8">
+            <div class="flex-1">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-500/15 text-primary-300 text-xs font-medium mb-4">ERP & Automation</div>
+              <h4 class="text-2xl font-semibold text-white mb-3">ERPNext – Unified Accounting & Business Automation Platform</h4>
+              <p class="text-slate-300 leading-relaxed mb-6">Demonstrated an integrated business system connecting accounting, billing, inventory, point of sale and supplier management. The project focused on eliminating duplicate entries and manual work while delivering timely financial visibility across the organisation.</p>
+              <div class="space-y-3 text-sm text-slate-400">
+                <div class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary-400 flex-shrink-0"></span><span>Interactive dashboard covering revenue, receivables, payables and net profit</span></div>
+                <div class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary-400 flex-shrink-0"></span><span>General ledger, trial balance and balance sheet generation</span></div>
+                <div class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary-400 flex-shrink-0"></span><span>Invoice & payment tracking with inventory visibility and low-stock alerts</span></div>
+                <div class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary-400 flex-shrink-0"></span><span>POS transactions fully linked to inventory and accounts; supplier purchase-order tracking</span></div>
+              </div>
+              <div class="mt-8">
+                <a href="https://linkedin.com/in/komal-mittal-1a0b3a2aa" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-primary-300 hover:text-primary-200 text-sm font-medium transition-colors">
+                  View project presentation on LinkedIn
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="lg:w-64 flex-shrink-0">
+              <div class="rounded-xl bg-gradient-to-br from-primary-900/60 to-slate-900 border border-white/5 p-5 space-y-4">
+                <div class="text-xs font-medium text-slate-400 uppercase tracking-wider">Key Outcomes</div>
+                <div class="space-y-3">
+                  <div class="flex items-center gap-3"><div class="w-8 h-8 rounded-lg bg-primary-500/20 flex items-center justify-center text-primary-300 text-xs font-bold">01</div><span class="text-sm text-slate-300">Reduced manual data entry</span></div>
+                  <div class="flex items-center gap-3"><div class="w-8 h-8 rounded-lg bg-primary-500/20 flex items-center justify-center text-primary-300 text-xs font-bold">02</div><span class="text-sm text-slate-300">Real-time financial visibility</span></div>
+                  <div class="flex items-center gap-3"><div class="w-8 h-8 rounded-lg bg-primary-500/20 flex items-center justify-center text-primary-300 text-xs font-bold">03</div><span class="text-sm text-slate-300">End-to-end process integration</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl mx-auto"></div>
+
+  <!-- Leadership -->
+  <section id="leadership" class="py-20 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-sm font-semibold tracking-widest text-primary-400 uppercase mb-3">Experience</h2>
+        <h3 class="text-3xl sm:text-4xl font-display font-bold text-white">Leadership & Campus Roles</h3>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="glass rounded-2xl p-6 card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary-500/20 flex items-center justify-center text-primary-300 flex-shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">Overall Coordinator</h4>
+              <p class="text-sm text-primary-300 mb-2">Management and Commerce (MAC) Forum</p>
+              <p class="text-sm text-slate-400 leading-relaxed">Led planning and execution of departmental activities and events during the final year of undergraduate studies.</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-accent-500/15 flex items-center justify-center text-accent-400 flex-shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">Joint Secretary</h4>
+              <p class="text-sm text-primary-300 mb-2">Entrepreneurship Development Cell (EDC)</p>
+              <p class="text-sm text-slate-400 leading-relaxed">Held a key student leadership position in the entrepreneurship-focused cell, supporting initiatives that foster entrepreneurial mindset.</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/15 flex items-center justify-center text-emerald-400 flex-shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">Co-Incharge – Industrial Visit</h4>
+              <p class="text-sm text-primary-300 mb-2">MAC Forum</p>
+              <p class="text-sm text-slate-400 leading-relaxed">Coordinated planning and execution of an industrial visit as a first-year MAC Forum member, ensuring smooth logistics and learning outcomes.</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 card-hover">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-violet-500/15 flex items-center justify-center text-violet-400 flex-shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <h4 class="text-base font-semibold text-white">Co-Incharge – Technical Committee</h4>
+              <p class="text-sm text-primary-300 mb-2">Student Central Association</p>
+              <p class="text-sm text-slate-400 leading-relaxed">Contributed to technical committee coordination and broader student activities, supporting event infrastructure and operations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl mx-auto"></div>
+
+  <!-- Certifications -->
+  <section id="certifications" class="py-20 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-sm font-semibold tracking-widest text-primary-400 uppercase mb-3">Credentials</h2>
+        <h3 class="text-3xl sm:text-4xl font-display font-bold text-white">Certifications & Achievements</h3>
+      </div>
+      <div class="space-y-5">
+        <div class="glass rounded-2xl p-6 sm:p-7 card-hover">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-primary-500/30 to-primary-700/30 flex items-center justify-center text-primary-300 flex-shrink-0 border border-primary-500/20"><span class="text-lg font-bold">IIM</span></div>
+            <div class="flex-1">
+              <h4 class="text-lg font-semibold text-white">AI-Powered Product Management & Growth Marketing</h4>
+              <p class="text-sm text-primary-300 mt-0.5">Indian Institute of Management Rohtak</p>
+              <p class="text-sm text-slate-400 mt-2">50-hour executive programme · 08 Mar 2026 – 02 Aug 2026</p>
+            </div>
+            <div class="sm:text-right"><span class="inline-block px-3 py-1 rounded-full bg-primary-500/15 text-primary-300 text-xs font-medium border border-primary-500/25">50 Hours</span></div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 sm:p-7 card-hover">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-500/20 to-sky-700/20 flex items-center justify-center text-sky-300 flex-shrink-0 border border-sky-500/20">
+              <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="flex-1">
+              <h4 class="text-lg font-semibold text-white">Introduction to FinTech</h4>
+              <p class="text-sm text-primary-300 mt-0.5">LinkedIn Learning</p>
+              <p class="text-sm text-slate-400 mt-2">Completed 03 Oct 2026 · 49 minutes</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 sm:p-7 card-hover">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500/20 to-amber-700/20 flex items-center justify-center text-amber-300 flex-shrink-0 border border-amber-500/20"><span class="text-sm font-bold tracking-tight">EY</span></div>
+            <div class="flex-1">
+              <h4 class="text-lg font-semibold text-white">AI for Productivity – eLearning Programme</h4>
+              <p class="text-sm text-primary-300 mt-0.5">Ernst & Young Associates LLP</p>
+              <p class="text-sm text-slate-400 mt-2">2 hours · 19 Sep 2026</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 sm:p-7 card-hover">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-rose-500/20 to-rose-700/20 flex items-center justify-center text-rose-300 flex-shrink-0 border border-rose-500/20">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+            </div>
+            <div class="flex-1">
+              <h4 class="text-lg font-semibold text-white">13th National B-Plan Championship</h4>
+              <p class="text-sm text-primary-300 mt-0.5">Makeintern at Unmaad, IIM Bangalore</p>
+              <p class="text-sm text-slate-400 mt-2">23–24 Feb 2025 · Certificate of Achievement for active participation and entrepreneurial effort</p>
+            </div>
+            <div class="sm:text-right"><span class="inline-block px-3 py-1 rounded-full bg-rose-500/15 text-rose-300 text-xs font-medium border border-rose-500/25">Achievement</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl mx-auto"></div>
+
+  <!-- Languages & Interests -->
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="glass rounded-2xl p-6 sm:p-8">
+          <h4 class="text-sm font-semibold tracking-widest text-primary-400 uppercase mb-5">Languages</h4>
+          <div class="space-y-4">
+            <div class="flex items-center justify-between"><span class="text-white font-medium">English</span><span class="text-sm text-slate-400">C2 – Proficient</span></div>
+            <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-primary-500 to-primary-300 rounded-full" style="width: 98%"></div></div>
+            <div class="flex items-center justify-between"><span class="text-white font-medium">Hindi</span><span class="text-sm text-slate-400">C2 – Proficient</span></div>
+            <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-primary-500 to-primary-300 rounded-full" style="width: 98%"></div></div>
+            <div class="flex items-center justify-between"><span class="text-white font-medium">Punjabi</span><span class="text-sm text-slate-400">C1 – Advanced</span></div>
+            <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-primary-500 to-primary-300 rounded-full" style="width: 85%"></div></div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6 sm:p-8">
+          <h4 class="text-sm font-semibold tracking-widest text-primary-400 uppercase mb-5">Areas of Interest</h4>
+          <div class="flex flex-wrap gap-2.5">
+            <span class="px-4 py-2 rounded-xl bg-primary-500/10 border border-primary-500/20 text-sm text-primary-200">FinTech</span>
+            <span class="px-4 py-2 rounded-xl bg-primary-500/10 border border-primary-500/20 text-sm text-primary-200">Digital Financial Services</span>
+            <span class="px-4 py-2 rounded-xl bg-primary-500/10 border border-primary-500/20 text-sm text-primary-200">Accounting Automation</span>
+            <span class="px-4 py-2 rounded-xl bg-primary-500/10 border border-primary-500/20 text-sm text-primary-200">AI in Business</span>
+            <span class="px-4 py-2 rounded-xl bg-primary-500/10 border border-primary-500/20 text-sm text-primary-200">Product Management</span>
+            <span class="px-4 py-2 rounded-xl bg-primary-500/10 border border-primary-500/20 text-sm text-primary-200">Growth Strategy</span>
+            <span class="px-4 py-2 rounded-xl bg-primary-500/10 border border-primary-500/20 text-sm text-primary-200">Entrepreneurship</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl mx-auto"></div>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="glass rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none">
+          <div class="absolute -top-24 -right-24 w-64 h-64 bg-primary-600/20 rounded-full blur-3xl"></div>
+          <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-accent-500/10 rounded-full blur-3xl"></div>
+        </div>
+        <div class="relative">
+          <h2 class="text-sm font-semibold tracking-widest text-primary-400 uppercase mb-3">Let’s Connect</h2>
+          <h3 class="text-3xl sm:text-4xl font-display font-bold text-white mb-4">Ready to explore opportunities</h3>
+          <p class="text-slate-300 max-w-lg mx-auto mb-10">Open to roles and conversations in FinTech, accounting automation, AI-enabled product work and growth-oriented teams.</p>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 flex-wrap">
+            <a href="mailto:mittalkomal2005@gmail.com" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-primary-600 hover:bg-primary-500 text-white font-semibold text-sm shadow-glow transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              mittalkomal2005@gmail.com
+            </a>
+            <a href="tel:+918968644555" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl glass hover:bg-white/10 text-slate-200 font-medium text-sm transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              +91 89686 44555
+            </a>
+            <a href="https://linkedin.com/in/komal-mittal-1a0b3a2aa" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl glass hover:bg-white/10 text-slate-200 font-medium text-sm transition-all">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a href="Komal_Mittal_CV.pdf" download class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-primary-600/20 border border-primary-500/40 hover:bg-primary-600/30 text-primary-200 font-medium text-sm transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 border-t border-white/5">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-sm text-slate-500">© 2026 Komal Mittal. All rights reserved.</div>
+      <div class="text-sm text-slate-500">FinTech · AI · Impact</div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) navbar.classList.add('glass', 'border-b', 'border-white/5');
+      else navbar.classList.remove('glass', 'border-b', 'border-white/5');
+    });
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (scrollY >= sectionTop) current = section.getAttribute('id');
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active', 'text-white');
+        if (link.getAttribute('href') === '#' + current) link.classList.add('active', 'text-white');
+      });
+    });
+  </script>
+</body>
+</html>
